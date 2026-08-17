@@ -1,0 +1,12 @@
+.pio/
+.vscode/
+.DS_Store
+*.pyc
+__pycache__/
+.venv/
+venv/
+firmware/.pio/
+app/.dart_tool/
+app/build/
+trials.csv
+*.mid

@@ -1,0 +1,19 @@
+Item,Qty,Vendor,SKU,Notes
+Adafruit Feather ESP32-S3 8MB,1,Adafruit,5323,MCU + USB + BLE + LiPo charger
+LiPo 3.7V 2000mAh JST-PH,1,Adafruit,2011,Or 4237 400mAh if you want smaller
+Half-size breadboard,1,Adafruit,64,Phase 1 prototype
+Male/male jumper 40x6in,1,Adafruit,758,
+USB-C cable data,1,Adafruit,4474,Not charge-only
+Feather stacking headers,1,Adafruit,2886,Optional
+Through-hole resistor pack,1,Adafruit,2143,Includes 220 and 100k
+Panel 3.5mm TRS jack,1,Adafruit,1430,Type A MIDI out
+TLC555CP CMOS 555 DIP,2,DigiKey,TLC555CP-ND,Not bipolar NE555
+8-pin DIP socket,2,DigiKey,A100204-ND,
+CUI SJ1-3525NG 3.5mm jack,2,DigiKey,CP-3525NG-ND,If skipping Adafruit 1430
+220 ohm 1/4W,20,DigiKey,CF14JT220RCT-ND,MIDI current loop
+100 k ohm 1/4W,20,DigiKey,CF14JT100KCT-ND,Dummy load + 555 network
+10 ohm 1/4W,10,DigiKey,CF14JT10R0CT-ND,Some Feather MIDI-power revs
+10k linear pot 9mm,1,DigiKey,PTV09A-4020F-B103-ND,Threshold
+4700pF ceramic,5,DigiKey,399-C315C472K1R5TA-ND,555 timing
+47uF electrolytic 25V,5,DigiKey,P1532-ND,Decoupling
+TENS snap leads + gel pads,1,Amazon,see SHOPPING.md,Plant electrodes

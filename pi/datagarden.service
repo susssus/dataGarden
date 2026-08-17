@@ -1,0 +1,13 @@
+[Unit]
+Description=DataGarden plant GSR MIDI
+After=network.target pigpiod.service
+Requires=pigpiod.service
+
+[Service]
+ExecStart=/usr/bin/python3 /home/pi/dataGarden/pi/gsr_midi.py --gpio 17 --scale pentatonic --log /home/pi/dataGarden/trials.csv
+Restart=on-failure
+User=pi
+WorkingDirectory=/home/pi/dataGarden/pi
+
+[Install]
+WantedBy=multi-user.target
